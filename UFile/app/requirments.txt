@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+transformers
+torch
+pillow
+pydantic-settings
